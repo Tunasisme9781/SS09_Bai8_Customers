@@ -73,6 +73,6 @@ end;
     $$;
 
 --gọi procedure
-call add_order_and_update_customer(56,10000);--thêm vào đơn hàng của khách hàng có id=56 với giá đơn hàng là 100.000
+call add_order_and_update_customer(56,10000);--thêm vào đơn hàng của khách hàng có id=56 với giá đơn hàng là 10000
 select * from ss9_bai8.customers where customer_id = 56;--gọi bảng customers với id = 56 để xem đã cập nhật được total_spent chưa
 select * from ss9_bai8.orders where customer_id = 56;--gọi để xem đơn hàng đã được thêm mới vào chưa
